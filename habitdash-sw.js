@@ -1,6 +1,6 @@
 /* HabitDash optional PWA service worker.
    Keep this file, the webmanifest, icon and HTML in the same HTTPS folder. */
-const CACHE_NAME = "habitdash-shell-v5";
+const CACHE_NAME = "habitdash-shell-v6";
 const APP_FILE = "./index.html";
 const SHELL_FILES = [
   APP_FILE,
@@ -8,14 +8,14 @@ const SHELL_FILES = [
   "./habitdash-icon.svg"
 ];
 const ICON_ASSET_PATHS = [
-  ["./icons/icon-192.png", "./icon-192.png"],
-  ["./icons/icon-512.png", "./icon-512.png"],
-  ["./icons/icon-maskable-512.png", "./icon-maskable-512.png"],
-  ["./icons/apple-touch-icon.png", "./apple-touch-icon.png"],
-  ["./icons/favicon.ico", "./favicon.ico"],
-  ["./icons/favicon-16.png", "./favicon-16.png"],
-  ["./icons/favicon-32.png", "./favicon-32.png"],
-  ["./icons/favicon-48.png", "./favicon-48.png"]
+  ["./icon-192.png", "./icons/icon-192.png"],
+  ["./icon-512.png", "./icons/icon-512.png"],
+  ["./icon-maskable-512.png", "./icons/icon-maskable-512.png"],
+  ["./apple-touch-icon.png", "./icons/apple-touch-icon.png"],
+  ["./favicon.ico", "./icons/favicon.ico"],
+  ["./favicon-16.png", "./icons/favicon-16.png"],
+  ["./favicon-32.png", "./icons/favicon-32.png"],
+  ["./favicon-48.png", "./icons/favicon-48.png"]
 ];
 const CACHEABLE_CDNS = new Set([
   "cdn.jsdelivr.net",
